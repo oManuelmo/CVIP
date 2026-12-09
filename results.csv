@@ -1,0 +1,143 @@
+image_name,real_coins,real_value,predicted_coins,predicted_value,correct_coins,correct_value,error_type,wrong_bimetallic,wrong_nordic_gold,wrong_copper_steel,bad_ellipses
+image_1.jpg,3,0.08,3,0.08,3,0.08,,0,0,0,0
+image_2.jpg,1,0.1,1,0.2,0,0,"denomination",0,1,0,0
+image_3.jpg,6,0.16,6,0.37,2,0.1,"denomination, material",0,0,4,3
+image_4.jpg,1,0.01,1,0.50,0,0,"denomination, material",0,0,1,0
+image_5.jpg,1,0.1,1,0.2,0,0,denomination,0,1,0,0
+image_6.jpg,1,0.2,1,0.2,1,0.2,,0,0,0,0
+image_7.jpg,3,1.05,3,0.45,1,0.05,denomination,0,2,0,1
+image_8.jpg,1,0.02,1,0.05,0,0,denomination,0,0,1,1
+image_9.jpg,1,0.05,1,0.05,1,0.05,,0,0,0,0
+image_10.jpg,1,0.1,1,0.5,0,0,denomination,0,1,0,0
+image_11.jpg,2,1.5,2,1.50,2,1.5,,0,0,0,2
+image_12.jpg,2,0.55,2,0.12,0,0,denomination,0,1,1,1
+image_13.jpg,1,1,1,1,1,1,,0,0,0,0
+image_14.jpg,1,0.2,1,0.5,0,0,denomination,0,1,0,0
+image_15.jpg,1,0.05,1,0.02,0,0,denomination,0,0,1,0
+image_16.jpg,2,0.03,2,0.1,0,0,denomination,0,0,2,1
+image_17.jpg,3,1.25,3,1.15,2,1.05,denomination,0,1,0,0
+image_18.jpg,3,1.07,3,1.04,2,1.02,denomination,0,0,1,0
+image_19.jpg,1,0.5,1,0.05,0,0,"denomination, material",0,1,0,0
+image_20.jpg,3,0.08,3,0.70,0,0,"denomination, material",0,0,3,1
+image_21.jpg,1,0.02,1,0.05,0,0,denomination,0,0,1,0
+image_22.jpg,1,2,1,2,1,2,,0,0,0,0
+image_23.jpg,2,0.25,2,0.20,0,0,"denomination, material",0,1,1,1
+image_24.jpg,3,0.35,3,0.35,3,0.35,,0,0,0,1
+image_25.jpg,3,2.25,3,2.15,2,2.05,denomination,0,1,0,0
+image_26.jpg,2,0.03,2,0.06,1,0.01,denomination,0,0,1,0
+image_27.jpg,5,3.35,5,3.80,3,3.20,"denomination, material",0,1,1,3
+image_28.jpg,2,1.02,2,1.02,2,1.02,,0,0,0,0
+image_29.jpg,1,1,1,1,1,1,,0,0,0,0
+image_30.jpg,3,0.11,3,0.20,2,0.1,"denomination, material",0,0,1,1
+image_31.jpg,2,1.5,2,1.05,1,1,"denomination, material",0,1,0,1
+image_32.jpg,3,1.3,3,1.3,3,1.3,,0,0,0,1
+image_33.jpg,1,0.02,1,0.05,0,0,denomination,0,0,1,0
+image_34.jpg,1,0.2,1,0.05,0,0,"denomination, material",0,1,0,0
+image_35.jpg,1,0.2,1,0.05,0,0,"denomination, material",0,1,0,0
+image_36.jpg,2,3,2,3,2,3,,0,0,0,2
+image_37.jpg,3,1.15,3,1.12,2,1.10,denomination,0,0,1,2
+image_38.jpg,7,1.71,7,1.48,4,1.26,denomination,0,2,1,4
+image_39.jpg,2,0.11,2,0.22,0,0,denomination,0,1,1,1
+image_40.jpg,5,3.35,5,3.65,4,3.15,denomination,0,1,0,1
+image_41.jpg,1,0.5,1,0.5,1,0.5,,0,0,0,0
+image_42.jpg,1,2,1,2,1,2,,0,0,0,0
+image_43.jpg,2,0.3,2,0.3,2,0.3,,0,0,0,0
+image_44.jpg,2,3,2,1.5,1,1,"denomination, material",1,0,0,1
+image_45.jpg,3,1.15,3,1.12,2,1.1,denomination,0,0,1,0
+image_46.jpg,3,1.7,3,1.15,1,1,"denomination, material",0,2,0,1
+image_47.jpg,3,1.55,3,1.52,2,1.5,denomination,0,0,1,0
+image_48.jpg,1,0.05,1,0.5,0,0,"denomination, material",0,0,1,0
+image_49.jpg,3,1.7,3,1.25,2,1.2,"denomination, material",0,1,0,0
+image_50.jpg,2,0.06,2,0.15,1,0.05,"denomination, material",0,0,1,0
+image_51.jpg,4,0.8,4,0.65,3,0.6,"denomination, material",0,1,0,2
+image_52.jpg,6,1.55,6,1.7,5,1.50,"denomination, material",0,0,1,1
+image_53.jpg,1,0.5,1,0.5,1,0.5,,0,0,0,0
+image_54.jpg,2,1.05,2,1.05,2,1.05,,0,0,0,0
+image_55.jpg,2,3,2,2.05,0,0,"denomination, material",2,0,0,0
+image_56.jpg,1,0.2,1,0.5,0,0,denomination,0,1,0,0
+image_57.jpg,3,2.6,3,2.6,3,2.6,,0,0,0,1
+image_58.jpg,3,3.5,3,3.20,2,3,denomination,0,1,0,0
+image_59.jpg,2,0.25,2,0.15,1,0.05,denomination,0,1,0,0
+image_60.jpg,1,0.01,1,0.02,0,0,denomination,0,0,1,0
+image_61.jpg,1,2,1,2,1,2,,0,0,0,0
+image_62.jpg,2,1.02,2,1.02,2,1.02,,0,0,0,0
+image_63.jpg,3,0.05,3,0.25,0,0,"denomination, material",0,0,3,1
+image_64.jpg,1,0.01,1,0.05,0,0,denomination,0,0,1,0
+image_65.jpg,1,0.02,1,0.05,0,0,denomination,0,0,1,0
+image_66.jpg,3,0.08,3,0.35,0,0,"denomination, material",0,0,3,2
+image_67.jpg,2,1.01,2,1.01,2,1.01,,0,0,0,0
+image_68.jpg,1,1,1,1,1,1,,0,0,0,0
+image_69.jpg,1,0.05,1,0.05,1,0.05,,0,0,0,0
+image_70.jpg,1,0.02,1,0.5,0,0,"denomination, material",0,0,1,0
+image_71.jpg,1,1,1,1,1,1,,0,0,0,1
+image_72.jpg,3,2.06,3,2.06,3,2.06,,0,0,0,0
+image_73.jpg,3,1.06,3,0.35,1,0.05,"denomination, material",1,0,1,1
+image_74.jpg,2,0.07,2,0.07,2,0.07,,0,0,0,0
+image_75.jpg,2,3,2,3,2,3,,0,0,0,1
+image_76.jpg,4,1.40,4,1.40,4,1.40,,0,0,0,0
+image_77.jpg,3,1.1,3,1.1,3,1.1,,0,0,0,0
+image_78.jpg,3,3.2,3,3.2,3,3.2,,0,0,0,0
+image_79.jpg,5,3.8,5,3.7,4,3.6,denomination,0,1,0,3
+image_80.jpg,2,0.12,2,0.12,2,0.12,,0,0,0,0
+image_81.jpg,1,0.5,1,0.5,1,0.5,,0,0,0,0
+image_82.jpg,1,0.05,1,0.01,0,0,denomination,0,0,1,0
+image_83.jpg,1,0.2,1,0.5,0,0,denomination,0,1,0,0
+image_84.jpg,4,0.14,4,0.37,2,0.07,"denomination, material",0,0,2,1
+image_85.jpg,5,3.35,5,3.45,4,3.25,denomination,0,1,0,2
+image_86.jpg,3,1.06,3,0.75,0,0,"denomination, material",1,0,2,1
+image_87.jpg,1,0.5,1,0.50,1,0.5,,0,0,0,0
+image_88.jpg,6,0.24,6,1,1,0.05,"denomination, material",0,1,4,2
+image_89.jpg,2,1.02,2,1.02,2,1.02,,0,0,0,1
+image_90.jpg,2,0.02,2,0.15,0,0,"denomination, material",0,0,2,0
+image_91.jpg,1,0.01,1,0.5,0,0,"denomination, material",0,0,1,0
+image_92.jpg,3,1.06,3,1.03,2,1.01,denomination,0,0,1,0
+image_93.jpg,1,0.1,1,0.5,0,0,denomination,0,1,0,0
+image_94.jpg,3,0.08,3,0.35,1,0.05,"denomination, material",0,0,2,1
+image_95.jpg,3,3,3,0.80,0,0,"denomination, material",0,3,0,0
+image_96.jpg,8,3.88,8,3.89,7,3.87,denomination,0,0,1,3
+image_97.jpg,4,3.40,4,3.40,4,3.40,,0,0,0,0
+image_98.jpg,4,2.16,4,2.26,3,2.06,denomination,0,1,0,1
+image_99.jpg,1,0.02,1,0.02,1,0.02,,0,0,0,0
+image_100.jpg,1,0.01,1,0.01,1,0.01,,0,0,0,0
+image_101.jpg,3,1.25,3,1.30,1,1,"denomination, material",0,1,1,1
+image_102.jpg,3,0.27,3,0.27,3,0.27,,0,0,0,0
+image_103.jpg,3,0.35,3,1.20,0,0,"denomination, material",0,2,1,0
+image_104.jpg,1,2,1,2,1,2,,0,0,0,0
+image_105.jpg,1,0.02,1,0.05,0,0,denomination,0,0,1,0
+image_106.jpg,3,3.05,3,1.10,2,1.05,"denomination, material",1,0,0,0
+image_107.jpg,1,0.02,1,0.05,0,0,denomination,0,0,1,0
+image_108.jpg,1,0.5,1,0.5,1,0.5,,0,0,0,0
+image_109.jpg,2,0.22,2,0.25,1,0.20,denomination,0,0,1,1
+image_110.jpg,2,0.03,2,0.12,0,0,"denomination, material",0,0,2,1
+image_111.jpg,3,0.08,3,0.75,0,0,"denomination, material",0,0,3,1
+image_112.jpg,3,0.16,3,0.17,2,0.15,denomination,0,0,1,2
+image_113.jpg,1,2,1,2,1,2,,0,0,0,0
+image_114.jpg,1,0.1,1,0.1,1,0.1,,0,0,0,0
+image_115.jpg,4,3.70,4,3.70,4,3.7,,0,0,0,0
+image_116.jpg,1,1,1,1,1,1,,0,0,0,0
+image_117.jpg,1,0.02,1,0.05,0,0,denomination,0,0,1,0
+image_118.jpg,8,3.88,8,3.96,7,3.86,"denomination, material",0,0,1,5
+image_119.jpg,1,0.01,1,0.01,1,0.01,,0,0,0,0
+image_120.jpg,2,1.05,2,1.02,1,1,denomination,0,0,1,1
+image_121.jpg,4,1.08,4,1.17,3,1.07,"denomination, material",0,0,1,0
+image_122.jpg,3,0.08,3,0.65,0,0,"denomination, material",0,0,3,0
+image_123.jpg,1,0.01,1,0.01,1,0.01,,0,0,0,0
+image_124.jpg,3,0.13,3,0.13,3,0.13,,0,0,0,0
+image_125.jpg,2,1.20,2,1.2,2,1.2,,0,0,0,0
+image_126.jpg,3,0.13,3,0.23,2,0.03,denomination,0,1,0,1
+image_127.jpg,2,0.03,2,0.60,0,0,"denomination, material",0,0,2,0
+image_128.jpg,3,1.25,3,0.45,2,0.25,"denomination, material",1,0,0,0
+image_129.jpg,1,0.01,1,0.02,0,0,denomination,0,0,1,0
+image_130.jpg,2,1.2,2,1.2,2,1.2,,0,0,0,0
+image_131.jpg,1,0.1,1,0.2,0,0,denomination,0,1,0,1
+image_132.jpg,4,1.10,4,1.70,2,0.7,denomination,0,2,0,0
+image_133.jpg,3,1.03,3,1.03,3,1.03,,0,0,0,2
+image_134.jpg,2,3,2,3,2,3,,0,0,0,0
+image_135.jpg,1,0.1,1,0.5,0,0,denomination,0,1,0,0
+image_136.jpg,2,2.1,2,2.5,1,2,denomination,0,1,0,2
+image_137.jpg,3,0.13,3,0.65,0,0,"denomination, material",0,1,2,1
+image_138.jpg,3,0.6,3,1.50,0,0,denomination,0,3,0,0
+image_139.jpg,2,0.07,2,0.04,1,0.02,denomination,0,0,1,1
+image_140.jpg,2,0.12,2,0.25,0,0,denomination,0,1,1,0
+image_141.jpg,1,1,1,1,1,1,,0,0,0,0
+image_142.jpg,2,1.02,2,1.02,2,1.02,,0,0,0,0

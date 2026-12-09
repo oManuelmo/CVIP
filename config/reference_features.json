@@ -1,0 +1,178 @@
+{
+  "2euro": {
+    "denomination": 2.0,
+    "diameter_mm": 25.75,
+    "material": "bimetallic",
+    "diameter_ratio": 1.0,
+    "semi_major_px": 82.95,
+    "inner_core": {
+      "L": 35.686275482177734,
+      "a_star": 4.0,
+      "b_star": 16.0,
+      "H": 16.0,
+      "S": 101.0
+    },
+    "outer_ring": {
+      "L": 34.11764907836914,
+      "a_star": 3.0,
+      "b_star": 5.0,
+      "H": 15.0,
+      "S": 44.0
+    },
+    "delta_e": 11.1562
+  },
+  "1euro": {
+    "denomination": 1.0,
+    "diameter_mm": 23.25,
+    "material": "bimetallic",
+    "diameter_ratio": 0.902913,
+    "semi_major_px": 97.72,
+    "inner_core": {
+      "L": 27.45098114013672,
+      "a_star": 8.0,
+      "b_star": 5.0,
+      "H": 4.0,
+      "S": 68.0
+    },
+    "outer_ring": {
+      "L": 31.372549057006836,
+      "a_star": 13.0,
+      "b_star": 15.0,
+      "H": 10.0,
+      "S": 128.5
+    },
+    "delta_e": 11.8482
+  },
+  "50cent": {
+    "denomination": 0.5,
+    "diameter_mm": 24.25,
+    "material": "nordic_gold",
+    "diameter_ratio": 0.941748,
+    "semi_major_px": 75.84,
+    "inner_core": {
+      "L": 29.411766052246094,
+      "a_star": 13.0,
+      "b_star": 20.0,
+      "H": 11.0,
+      "S": 150.0
+    },
+    "outer_ring": {
+      "L": 31.372549057006836,
+      "a_star": 13.0,
+      "b_star": 20.0,
+      "H": 11.0,
+      "S": 147.0
+    },
+    "delta_e": 1.9608
+  },
+  "20cent": {
+    "denomination": 0.2,
+    "diameter_mm": 22.25,
+    "material": "nordic_gold",
+    "diameter_ratio": 0.864078,
+    "semi_major_px": 68.48,
+    "inner_core": {
+      "L": 30.19607925415039,
+      "a_star": 13.0,
+      "b_star": 19.0,
+      "H": 12.0,
+      "S": 143.0
+    },
+    "outer_ring": {
+      "L": 30.19607925415039,
+      "a_star": 12.0,
+      "b_star": 20.0,
+      "H": 12.0,
+      "S": 145.0
+    },
+    "delta_e": 1.4142
+  },
+  "10cent": {
+    "denomination": 0.1,
+    "diameter_mm": 19.75,
+    "material": "nordic_gold",
+    "diameter_ratio": 0.76699,
+    "semi_major_px": 65.7,
+    "inner_core": {
+      "L": 30.980392456054688,
+      "a_star": 16.0,
+      "b_star": 23.0,
+      "H": 11.0,
+      "S": 164.0
+    },
+    "outer_ring": {
+      "L": 29.411766052246094,
+      "a_star": 16.0,
+      "b_star": 22.0,
+      "H": 11.0,
+      "S": 164.0
+    },
+    "delta_e": 1.8603
+  },
+  "5cent": {
+    "denomination": 0.05,
+    "diameter_mm": 21.25,
+    "material": "copper_steel",
+    "diameter_ratio": 0.825243,
+    "semi_major_px": 71.48,
+    "inner_core": {
+      "L": 18.431373596191406,
+      "a_star": 22.0,
+      "b_star": 15.0,
+      "H": 4.0,
+      "S": 167.0
+    },
+    "outer_ring": {
+      "L": 21.568628311157227,
+      "a_star": 26.0,
+      "b_star": 18.0,
+      "H": 4.0,
+      "S": 170.0
+    },
+    "delta_e": 5.9027
+  },
+  "2cent": {
+    "denomination": 0.02,
+    "diameter_mm": 18.75,
+    "material": "copper_steel",
+    "diameter_ratio": 0.728155,
+    "semi_major_px": 66.83,
+    "inner_core": {
+      "L": 29.803922653198242,
+      "a_star": 16.0,
+      "b_star": 15.0,
+      "H": 7.0,
+      "S": 133.0
+    },
+    "outer_ring": {
+      "L": 29.803922653198242,
+      "a_star": 17.0,
+      "b_star": 16.0,
+      "H": 7.0,
+      "S": 138.0
+    },
+    "delta_e": 1.4142
+  },
+  "1cent": {
+    "denomination": 0.01,
+    "diameter_mm": 16.25,
+    "material": "copper_steel",
+    "diameter_ratio": 0.631068,
+    "semi_major_px": 56.85,
+    "inner_core": {
+      "L": 23.52941131591797,
+      "a_star": 23.0,
+      "b_star": 19.0,
+      "H": 6.0,
+      "S": 177.0
+    },
+    "outer_ring": {
+      "L": 24.705883026123047,
+      "a_star": 24.0,
+      "b_star": 20.0,
+      "H": 5.0,
+      "S": 176.0
+    },
+    "delta_e": 1.8396
+  }
+}
